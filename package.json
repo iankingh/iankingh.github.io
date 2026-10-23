@@ -5,6 +5,10 @@
     "test": "node --test tests/*.test.mjs"
   },
   "devDependencies": {
-    "playwright": "1.57.0"
-  }
+    "playwright": "1.64.1"
+  },
+  "engines": {
+    "node": "^24.22.1"
+  },
+  "packageManager": "npm@11.20.0"
 }

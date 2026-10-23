@@ -6,7 +6,7 @@ import { chromium } from 'playwright';
 const destination = 'https://iankingh.github.io/blog/';
 const source = await readFile(new URL('../index.html', import.meta.url), 'utf8');
 let browser;
-before(async () => { browser = await chromium.launch(); });
+before(async () => { browser = await chromium.launch({ executablePath: process.env.CHROME_BIN }); });
 after(async () => { await browser?.close(); });
 
 async function open(t, javaScriptEnabled, html) {
