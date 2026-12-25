@@ -13,10 +13,10 @@ GitHub profile README.
 
 ## Maintenance
 
-There is no build step, dependency manifest, submodule, custom domain file, or
-deployment workflow in this repository. `index.html` is the complete site; any
-GitHub Pages publishing configuration is repository-side configuration and is
-not represented here.
+The redirect has no build step or runtime dependencies. GitHub Pages serves
+`index.html` directly. The npm manifest and lockfile are for Playwright tests
+only. With Node.js 26, run `npm ci`, `npx playwright install chromium` and
+`npm test`. CI runs the same checks on pull requests and pushes to master.
 
 To change the destination, update the canonical link, HTML refresh, JavaScript
 redirect, and fallback link in `index.html`. Visitors who cannot be redirected
